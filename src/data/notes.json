@@ -1,0 +1,68 @@
+[
+  {
+    "id": "note-dsa-u1",
+    "title": "Unit 1: Asymptotic Analysis & Linked Lists",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "unit": "Unit 1",
+    "description": "Concise lecture notes covering time/space trade-offs, recurrence relations, and pointer manipulation in singly and doubly linked lists.",
+    "topics": ["Big-O Notation", "Master Theorem", "Singly Linked List", "Doubly Linked List"],
+    "updatedAt": "2026-08-12",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesDSAU1DriveId/view?usp=sharing"
+  },
+  {
+    "id": "note-dsa-u3",
+    "title": "Unit 3: Trees, BST & AVL Rotations",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "unit": "Unit 3",
+    "description": "Illustrated walkthrough of tree traversals, BST deletion cases, balance factors, and LL/RR/LR/RL rotations in AVL trees.",
+    "topics": ["Tree Traversals", "BST Operations", "AVL Rotations", "Binary Heaps"],
+    "updatedAt": "2026-09-05",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesDSAU3DriveId/view?usp=sharing"
+  },
+  {
+    "id": "note-dbms-u2",
+    "title": "Unit 2: Relational Algebra & Advanced SQL",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "unit": "Unit 2",
+    "description": "Solved query examples covering selection, projection, division, correlated subqueries, joins, and aggregate grouping.",
+    "topics": ["Relational Algebra", "Joins", "Subqueries", "Views & Triggers"],
+    "updatedAt": "2026-08-22",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesDBMSU2DriveId/view?usp=sharing"
+  },
+  {
+    "id": "note-dbms-u3",
+    "title": "Unit 3: Functional Dependencies & Normalization",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "unit": "Unit 3",
+    "description": "Step-by-step canonical cover computation, candidate key finding, and decomposition into 3NF and BCNF.",
+    "topics": ["Attribute Closure", "1NF / 2NF / 3NF", "BCNF", "Dependency Preservation"],
+    "updatedAt": "2026-09-18",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesDBMSU3DriveId/view?usp=sharing"
+  },
+  {
+    "id": "note-os-u2",
+    "title": "Unit 2: Synchronization & Deadlock Avoidance",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "unit": "Unit 2",
+    "description": "Detailed notes on race conditions, counting vs binary semaphores, and solved Banker's Algorithm safety sequences.",
+    "topics": ["Mutex & Semaphores", "Producer-Consumer", "Coffman Conditions", "Banker's Algorithm"],
+    "updatedAt": "2026-10-01",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesOSU2DriveId/view?usp=sharing"
+  },
+  {
+    "id": "note-wt-u4",
+    "title": "Unit 4: React Hooks & Service-Layer Architecture",
+    "subject": "Web Technologies",
+    "semester": "Semester 6",
+    "unit": "Unit 4",
+    "description": "Best practices for structuring scalable React applications using Pure CSS Modules and decoupled async data services.",
+    "topics": ["useState & useEffect", "React Router", "CSS Modules", "Async Services"],
+    "updatedAt": "2026-10-14",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleNotesWTU4DriveId/view?usp=sharing"
+  }
+]

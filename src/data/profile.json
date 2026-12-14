@@ -1,0 +1,72 @@
+{
+  "id": "profile-main",
+  "name": "Prof. Prafull Kulkarni",
+  "designation": "Assistant Professor, Computer Science & Engineering",
+  "department": "Department of Computer Science & Engineering",
+  "institution": "Institute of Engineering & Technology",
+  "initials": "PK",
+  "tagline": "Teaching foundational Computer Science, Systems Programming, and Full-Stack Web Engineering.",
+  "bio": "I am an academician and systems-oriented software educator dedicated to helping undergraduate Computer Science students master core theory through hands-on lab experimentation, clean code, and real-world engineering projects.",
+  "qualifications": [
+    {
+      "degree": "M.Tech in Computer Science & Engineering",
+      "institution": "National Institute of Technology",
+      "year": "2018"
+    },
+    {
+      "degree": "B.E. in Computer Engineering",
+      "institution": "University of Pune",
+      "year": "2015"
+    }
+  ],
+  "subjectsTaught": [
+    {
+      "id": "sub-dsa",
+      "code": "CS301",
+      "name": "Data Structures & Algorithms",
+      "semester": "Semester 3"
+    },
+    {
+      "id": "sub-dbms",
+      "code": "CS402",
+      "name": "Database Management Systems",
+      "semester": "Semester 4"
+    },
+    {
+      "id": "sub-os",
+      "code": "CS501",
+      "name": "Operating Systems",
+      "semester": "Semester 5"
+    },
+    {
+      "id": "sub-wt",
+      "code": "CS603",
+      "name": "Web Technologies",
+      "semester": "Semester 6"
+    }
+  ],
+  "researchInterests": [
+    "Algorithms & Competitive Programming",
+    "Distributed Database Systems",
+    "Operating System Internals",
+    "Modern Web Architecture"
+  ],
+  "officeHours": [
+    {
+      "day": "Monday & Wednesday",
+      "time": "2:00 PM – 4:00 PM",
+      "location": "CS Faculty Room 204, Academic Block B"
+    },
+    {
+      "day": "Friday (Lab Doubt Session)",
+      "time": "11:00 AM – 1:00 PM",
+      "location": "Programming Lab 2"
+    }
+  ],
+  "contact": {
+    "email": "prafull.cs@university-portal.edu",
+    "github": "https://github.com",
+    "linkedin": "https://www.linkedin.com",
+    "youtube": "https://www.youtube.com"
+  }
+}

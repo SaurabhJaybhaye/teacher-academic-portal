@@ -1,0 +1,88 @@
+[
+  {
+    "id": "lab-dsa-01",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "experimentNumber": 1,
+    "title": "Implementation of Stack Operations Using Array",
+    "aim": "To implement a fixed-capacity Stack ADT in C supporting push, pop, peek, and display operations with overflow and underflow checks.",
+    "algorithm": [
+      "Initialize an integer array stack[MAX] and set top = -1.",
+      "For push(x): check if top == MAX - 1; if true report Stack Overflow, else increment top and assign stack[top] = x.",
+      "For pop(): check if top == -1; if true report Stack Underflow, else return stack[top] and decrement top.",
+      "For peek(): return stack[top] when top >= 0.",
+      "Traverse from top down to 0 to display stack contents."
+    ],
+    "language": "c",
+    "code": "#include <stdio.h>\n#define MAX 5\n\nint stack[MAX];\nint top = -1;\n\nvoid push(int value) {\n    if (top == MAX - 1) {\n        printf(\"Stack Overflow\\n\");\n        return;\n    }\n    stack[++top] = value;\n    printf(\"Pushed %d\\n\", value);\n}\n\nint pop(void) {\n    if (top == -1) {\n        printf(\"Stack Underflow\\n\");\n        return -1;\n    }\n    return stack[top--];\n}\n\nvoid display(void) {\n    if (top == -1) {\n        printf(\"Stack is empty\\n\");\n        return;\n    }\n    printf(\"Stack elements: \");\n    for (int i = top; i >= 0; i--) {\n        printf(\"%d \", stack[i]);\n    }\n    printf(\"\\n\");\n}\n\nint main(void) {\n    push(10);\n    push(20);\n    push(30);\n    display();\n    printf(\"Popped: %d\\n\", pop());\n    display();\n    return 0;\n}",
+    "sampleOutput": "Pushed 10\nPushed 20\nPushed 30\nStack elements: 30 20 10\nPopped: 30\nStack elements: 20 10"
+  },
+  {
+    "id": "lab-dsa-02",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "experimentNumber": 2,
+    "title": "Binary Search Tree Insertion and Inorder Traversal",
+    "aim": "To construct a Binary Search Tree (BST) and verify sorted order retrieval using recursive inorder traversal in C.",
+    "algorithm": [
+      "Define a Node structure containing data, left pointer, and right pointer.",
+      "If root is NULL, allocate a new node and return it.",
+      "Recursively insert into root->left if key < root->data, otherwise into root->right.",
+      "Perform inorder traversal (Left -> Root -> Right) to print elements in ascending order."
+    ],
+    "language": "c",
+    "code": "#include <stdio.h>\n#include <stdlib.h>\n\ntypedef struct Node {\n    int data;\n    struct Node *left;\n    struct Node *right;\n} Node;\n\nNode *createNode(int value) {\n    Node *node = (Node *)malloc(sizeof(Node));\n    node->data = value;\n    node->left = NULL;\n    node->right = NULL;\n    return node;\n}\n\nNode *insert(Node *root, int value) {\n    if (root == NULL) return createNode(value);\n    if (value < root->data) {\n        root->left = insert(root->left, value);\n    } else if (value > root->data) {\n        root->right = insert(root->right, value);\n    }\n    return root;\n}\n\nvoid inorder(Node *root) {\n    if (root == NULL) return;\n    inorder(root->left);\n    printf(\"%d \", root->data);\n    inorder(root->right);\n}\n\nint main(void) {\n    int keys[] = {50, 30, 70, 20, 40, 60, 80};\n    Node *root = NULL;\n    for (int i = 0; i < 7; i++) {\n        root = insert(root, keys[i]);\n    }\n    printf(\"Inorder Traversal: \");\n    inorder(root);\n    printf(\"\\n\");\n    return 0;\n}",
+    "sampleOutput": "Inorder Traversal: 20 30 40 50 60 70 80"
+  },
+  {
+    "id": "lab-dbms-01",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "experimentNumber": 1,
+    "title": "Relational Schema Creation, Joins, and Aggregate Queries",
+    "aim": "To design normalized Students and Enrollments tables with foreign key constraints and execute INNER JOIN and GROUP BY queries in SQL.",
+    "algorithm": [
+      "Create the Students table with student_id as PRIMARY KEY.",
+      "Create the Enrollments table referencing Students(student_id) via FOREIGN KEY.",
+      "Insert sample academic records across multiple CS courses.",
+      "Run an INNER JOIN combined with GROUP BY and HAVING to compute average grades per course."
+    ],
+    "language": "sql",
+    "code": "CREATE TABLE Students (\n    student_id INT PRIMARY KEY,\n    full_name VARCHAR(100) NOT NULL,\n    semester INT NOT NULL\n);\n\nCREATE TABLE Enrollments (\n    enroll_id INT PRIMARY KEY,\n    student_id INT,\n    course_code VARCHAR(10) NOT NULL,\n    marks INT CHECK (marks BETWEEN 0 AND 100),\n    FOREIGN KEY (student_id) REFERENCES Students(student_id)\n);\n\nINSERT INTO Students VALUES (101, 'Aarav Mehta', 4);\nINSERT INTO Students VALUES (102, 'Diya Sharma', 4);\n\nINSERT INTO Enrollments VALUES (1, 101, 'CS402', 88);\nINSERT INTO Enrollments VALUES (2, 102, 'CS402', 94);\n\nSELECT e.course_code, COUNT(*) AS total_students, AVG(e.marks) AS avg_marks\nFROM Students s\nINNER JOIN Enrollments e ON s.student_id = e.student_id\nGROUP BY e.course_code\nHAVING AVG(e.marks) >= 75;",
+    "sampleOutput": "course_code | total_students | avg_marks\nCS402       | 2              | 91.00"
+  },
+  {
+    "id": "lab-os-01",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "experimentNumber": 1,
+    "title": "Round Robin CPU Scheduling Simulation",
+    "aim": "To simulate the preemptive Round Robin scheduling algorithm in Python and calculate average Waiting Time and Turnaround Time.",
+    "algorithm": [
+      "Read process burst times and fixed time quantum q.",
+      "Maintain remaining_time for each process and cycle through the ready queue.",
+      "Execute each process for min(q, remaining_time) and advance global clock.",
+      "When remaining_time reaches 0, record completion time and compute Turnaround Time = Completion - Arrival and Waiting Time = Turnaround - Burst."
+    ],
+    "language": "python",
+    "code": "from collections import deque\n\ndef round_robin(processes, quantum):\n    queue = deque(processes)\n    remaining = {pid: burst for pid, burst in processes}\n    current_time = 0\n    completion = {}\n\n    while queue:\n        pid, _ = queue.popleft()\n        exec_time = min(quantum, remaining[pid])\n        current_time += exec_time\n        remaining[pid] -= exec_time\n\n        if remaining[pid] > 0:\n            queue.append((pid, remaining[pid]))\n        else:\n            completion[pid] = current_time\n\n    for pid, burst in processes:\n        tat = completion[pid]\n        wt = tat - burst\n        print(f\"{pid}: Completion={tat}, TAT={tat}, WT={wt}\")\n\nif __name__ == \"__main__\":\n    jobs = [(\"P1\", 10), (\"P2\", 4), (\"P3\", 6)]\n    round_robin(jobs, quantum=3)",
+    "sampleOutput": "P1: Completion=20, TAT=20, WT=10\nP2: Completion=13, TAT=13, WT=9\nP3: Completion=16, TAT=16, WT=10"
+  },
+  {
+    "id": "lab-wt-01",
+    "subject": "Web Technologies",
+    "semester": "Semester 6",
+    "experimentNumber": 1,
+    "title": "Asynchronous Data Fetching with Error Handling in JavaScript",
+    "aim": "To fetch academic JSON data asynchronously using Fetch API with async/await and handle HTTP and network failures gracefully.",
+    "algorithm": [
+      "Define an async function taking the API endpoint URL.",
+      "Wrap fetch(url) inside a try/catch block.",
+      "Verify response.ok before parsing JSON; throw a descriptive Error otherwise.",
+      "Render retrieved items or display a fallback error message in the UI."
+    ],
+    "language": "javascript",
+    "code": "async function fetchCourses(endpoint) {\n  try {\n    const response = await fetch(endpoint);\n    if (!response.ok) {\n      throw new Error(`HTTP ${response.status}: Failed to load courses`);\n    }\n    const courses = await response.json();\n    return courses.map(({ code, title }) => `${code} — ${title}`);\n  } catch (error) {\n    return [`Error: ${error.message}`];\n  }\n}\n\nfetchCourses('/api/courses.json').then((list) => {\n  list.forEach((entry) => console.info(entry));\n});",
+    "sampleOutput": "CS301 — Data Structures & Algorithms\nCS402 — Database Management Systems"
+  }
+]

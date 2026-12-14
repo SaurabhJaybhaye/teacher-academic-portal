@@ -1,0 +1,54 @@
+[
+  {
+    "id": "proj-01",
+    "title": "Visual Algorithm & Pathfinding Sandbox",
+    "category": "Mini Project",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "problemStatement": "Students often struggle to trace how BFS, DFS, and Dijkstra explore weighted grids. This interactive tool animates node visits and shortest paths step-by-step.",
+    "techStack": ["JavaScript", "HTML5 Canvas", "CSS Grid"],
+    "outcomes": "Helps learners compare traversal order and path optimality across different heuristic weights.",
+    "githubUrl": "https://github.com",
+    "demoUrl": "https://github.com",
+    "status": "Completed"
+  },
+  {
+    "id": "proj-02",
+    "title": "Campus Lab Attendance & Equipment Tracker",
+    "category": "Mini Project",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "problemStatement": "Manual paper logs for CS lab seat allocation and hardware issue reporting are error-prone and hard to audit across batches.",
+    "techStack": ["React", "PostgreSQL", "Express", "Pure CSS"],
+    "outcomes": "Provides normalized relational tracking of lab workstations, batch attendance, and maintenance tickets.",
+    "githubUrl": "https://github.com",
+    "demoUrl": "",
+    "status": "Completed"
+  },
+  {
+    "id": "proj-03",
+    "title": "Interactive CPU Scheduler & Memory Paging Simulator",
+    "category": "Final Year",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "problemStatement": "Static textbook diagrams do not let students test custom process arrival times or compare page replacement hit ratios interactively.",
+    "techStack": ["React", "Web Workers", "CSS Modules", "Vitest"],
+    "outcomes": "Generates real-time Gantt charts, turnaround metrics, and Belady's anomaly visualizations for FIFO, LRU, and Optimal policies.",
+    "githubUrl": "https://github.com",
+    "demoUrl": "https://github.com",
+    "status": "Featured"
+  },
+  {
+    "id": "proj-04",
+    "title": "Academic Viva & Code Evaluation Assistant",
+    "category": "Final Year",
+    "subject": "Web Technologies",
+    "semester": "Semester 6",
+    "problemStatement": "Managing lab viva rubrics, student repository submissions, and structured feedback for 120+ students creates heavy administrative overhead.",
+    "techStack": ["React", "Vite", "Firebase Firestore", "CSS Modules"],
+    "outcomes": "Streamlines rubric-based grading, GitHub submission previews, and exportable semester lab reports.",
+    "githubUrl": "https://github.com",
+    "demoUrl": "",
+    "status": "In Progress"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vid-dsa-01",
+    "title": "Asymptotic Complexity & Big-O Explained Visually",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "playlist": "DSA Core Foundations",
+    "duration": "24:15",
+    "description": "Builds intuition for worst-case, average-case, and amortized time complexity with step-by-step code examples.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=8hly31xKli0"
+  },
+  {
+    "id": "vid-dsa-02",
+    "title": "AVL Trees & Rotations Made Simple",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "playlist": "DSA Core Foundations",
+    "duration": "31:40",
+    "description": "Visualizes balance factors and demonstrates LL, RR, LR, and RL single and double rotations.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=jDM6_TnYIqE"
+  },
+  {
+    "id": "vid-dbms-01",
+    "title": "Database Normalization: 1NF to BCNF Step-by-Step",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "playlist": "DBMS & SQL Mastery",
+    "duration": "28:50",
+    "description": "Walks through real relational anomalies and how functional dependencies guide clean schema decomposition.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=UrYLYV7WSHM"
+  },
+  {
+    "id": "vid-os-01",
+    "title": "CPU Scheduling & Context Switching Internals",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "playlist": "Operating Systems Series",
+    "duration": "22:10",
+    "description": "Compares FCFS, SJF, and Round Robin using Gantt charts and analyzes convoy effect vs response time.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ewvRgNwN9G8"
+  },
+  {
+    "id": "vid-os-02",
+    "title": "Virtual Memory, Paging & Page Fault Handling",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "playlist": "Operating Systems Series",
+    "duration": "26:35",
+    "description": "Explains logical-to-physical address translation, page tables, TLB hits/misses, and LRU replacement.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qlH4-oHnBb8"
+  },
+  {
+    "id": "vid-wt-01",
+    "title": "Responsive Layouts with CSS Grid & Flexbox",
+    "subject": "Web Technologies",
+    "semester": "Semester 6",
+    "playlist": "Modern Web Engineering",
+    "duration": "19:45",
+    "description": "Hands-on demonstration of building mobile-first card grids and navigation bars using Pure CSS without frameworks.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=EiNiSFIPIQE"
+  }
+]

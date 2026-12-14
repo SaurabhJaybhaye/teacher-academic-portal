@@ -1,0 +1,206 @@
+[
+  {
+    "id": "syl-cs301",
+    "code": "CS301",
+    "subject": "Data Structures & Algorithms",
+    "semester": "Semester 3",
+    "credits": 4,
+    "overview": "Covers linear and non-linear data structures, asymptotic complexity analysis, searching, sorting, trees, graphs, and hashing techniques.",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleSyllabusCS301DriveId/view?usp=sharing",
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Algorithm Analysis & Linear Data Structures",
+        "topics": [
+          "Time and space complexity, Big-O, Omega, Theta notations",
+          "Arrays, sparse matrices, and polynomial representation",
+          "Singly, doubly, and circular linked lists"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Stacks, Queues & Recursion",
+        "topics": [
+          "Stack ADT, infix-to-postfix conversion, expression evaluation",
+          "Linear queue, circular queue, priority queue, and deque",
+          "Recursion trees and backtracking fundamentals"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Trees & Balanced Search Structures",
+        "topics": [
+          "Binary trees, traversals (inorder, preorder, postorder, level-order)",
+          "Binary Search Trees (BST) and AVL tree rotations",
+          "Heaps and priority queue applications"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Graphs, Sorting & Hashing",
+        "topics": [
+          "Graph representations, BFS, DFS, Dijkstra, Prim & Kruskal",
+          "Merge Sort, Quick Sort, Heap Sort, and Radix Sort",
+          "Hash functions and collision resolution strategies"
+        ]
+      }
+    ],
+    "referenceBooks": [
+      "Ellis Horowitz, Sartaj Sahni — Fundamentals of Data Structures in C",
+      "Thomas H. Cormen et al. — Introduction to Algorithms (CLRS)"
+    ]
+  },
+  {
+    "id": "syl-cs402",
+    "code": "CS402",
+    "subject": "Database Management Systems",
+    "semester": "Semester 4",
+    "credits": 4,
+    "overview": "Introduces relational data modeling, SQL querying, schema normalization, transaction management, concurrency control, and indexing.",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleSyllabusCS402DriveId/view?usp=sharing",
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Database Architecture & ER Modeling",
+        "topics": [
+          "Three-schema architecture and data independence",
+          "Entity-Relationship (ER) and Enhanced ER diagrams",
+          "Mapping ER models to relational schemas"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Relational Algebra & SQL",
+        "topics": [
+          "Relational algebra operations and tuple calculus",
+          "DDL, DML, DCL, joins, subqueries, views, and triggers",
+          "Stored procedures and window functions"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Normalization & File Organization",
+        "topics": [
+          "Functional dependencies and Armstrong axioms",
+          "1NF, 2NF, 3NF, BCNF, and lossless join decomposition",
+          "B-Tree and B+ Tree indexing structures"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Transactions & Concurrency Control",
+        "topics": [
+          "ACID properties and transaction states",
+          "Conflict serializability, Two-Phase Locking (2PL), timestamps",
+          "Crash recovery using Write-Ahead Logging (WAL)"
+        ]
+      }
+    ],
+    "referenceBooks": [
+      "Abraham Silberschatz, Henry Korth — Database System Concepts",
+      "Ramez Elmasri, Shamkant Navathe — Fundamentals of Database Systems"
+    ]
+  },
+  {
+    "id": "syl-cs501",
+    "code": "CS501",
+    "subject": "Operating Systems",
+    "semester": "Semester 5",
+    "credits": 4,
+    "overview": "Explores process management, CPU scheduling, synchronization, deadlocks, virtual memory, and file system implementation.",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleSyllabusCS501DriveId/view?usp=sharing",
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "OS Structure & Process Management",
+        "topics": [
+          "System calls, kernel architectures, and boot sequence",
+          "Process states, PCB, context switching, and POSIX threads",
+          "CPU scheduling: FCFS, SJF, Round Robin, Multilevel Feedback Queue"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Process Synchronization & Deadlocks",
+        "topics": [
+          "Critical section problem, mutexes, semaphores, monitors",
+          "Classic problems: Producer-Consumer, Readers-Writers, Dining Philosophers",
+          "Deadlock prevention, avoidance (Banker's Algorithm), and detection"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "Memory & Virtual Memory Management",
+        "topics": [
+          "Contiguous allocation, paging, segmentation, TLB",
+          "Demand paging, page replacement (FIFO, LRU, Optimal)",
+          "Thrashing and working-set model"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Storage, I/O & File Systems",
+        "topics": [
+          "File allocation methods, directories, and inodes",
+          "Disk scheduling algorithms (SCAN, C-SCAN, LOOK)",
+          "Linux Virtual File System (VFS) overview"
+        ]
+      }
+    ],
+    "referenceBooks": [
+      "Abraham Silberschatz, Peter Galvin — Operating System Concepts",
+      "Remzi H. Arpaci-Dusseau — Operating Systems: Three Easy Pieces (OSTEP)"
+    ]
+  },
+  {
+    "id": "syl-cs603",
+    "code": "CS603",
+    "subject": "Web Technologies",
+    "semester": "Semester 6",
+    "credits": 3,
+    "overview": "Focuses on semantic HTML5, modern CSS layout systems, ES6+ JavaScript, React component architecture, and RESTful API integration.",
+    "driveUrl": "https://drive.google.com/file/d/1V1SampleSyllabusCS603DriveId/view?usp=sharing",
+    "units": [
+      {
+        "unitNumber": 1,
+        "title": "Web Fundamentals & Semantic HTML",
+        "topics": [
+          "HTTP/HTTPS request-response lifecycle and status codes",
+          "Semantic HTML5 landmarks and web accessibility (WCAG)",
+          "Forms, validation, and responsive viewport design"
+        ]
+      },
+      {
+        "unitNumber": 2,
+        "title": "Modern CSS Layout & Architecture",
+        "topics": [
+          "Box model, CSS Flexbox, and CSS Grid systems",
+          "CSS Custom Properties (design tokens) and CSS Modules",
+          "Mobile-first breakpoints and fluid typography"
+        ]
+      },
+      {
+        "unitNumber": 3,
+        "title": "JavaScript ES6+ & Asynchronous Web",
+        "topics": [
+          "Closures, modules, array methods, destructuring",
+          "DOM manipulation, event delegation, and Fetch API",
+          "Promises, async/await, and error handling"
+        ]
+      },
+      {
+        "unitNumber": 4,
+        "title": "Component-Based UI with React",
+        "topics": [
+          "JSX, component composition, props, and state hooks",
+          "Client-side routing and service layer separation",
+          "Static & cloud deployment best practices"
+        ]
+      }
+    ],
+    "referenceBooks": [
+      "Marijn Haverbeke — Eloquent JavaScript",
+      "MDN Web Docs & Official React Documentation"
+    ]
+  }
+]

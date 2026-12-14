@@ -1,0 +1,26 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-sm);
+  padding-block: var(--space-3xl);
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+.code {
+  font-family: var(--font-mono);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.title {
+  font-size: var(--text-2xl);
+}
+
+.description {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}

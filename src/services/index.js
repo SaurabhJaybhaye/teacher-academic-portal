@@ -1,0 +1,6 @@
+export { getProfile } from './profileService'
+export { getSyllabus, getSyllabusBySemester } from './syllabusService'
+export { getLabManuals, getLabManualsBySubject } from './labsService'
+export { getNotes, getNotesBySubject } from './notesService'
+export { getVideos, getVideosBySubject } from './videosService'
+export { getProjects, getProjectsByCategory } from './projectsService'
